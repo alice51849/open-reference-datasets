@@ -68,6 +68,15 @@ independent iOS app studio.
   [data dictionary](DATA_DICTIONARY.md) ·
   [web + schema](https://alice51849.github.io/ios-app-guide/data/family-travel-missions.html) ·
   [繁體中文頁](https://alice51849.github.io/ios-app-guide/zh-Hant/data/family-travel-missions.html)
+- **Family travel observation passport OER (English / Traditional Chinese)** —
+  a 14-page, privacy-first printable generated from the taxonomy above. Includes one
+  adult guide, 12 setting pages, reusable attribution guidance, A4 and US Letter editions,
+  selectable text and machine-readable `schema.org/LearningResource` metadata.
+  [English web edition](https://alice51849.github.io/ios-app-guide/tools/family-travel-observation-passport.html) ·
+  [繁體中文網頁版](https://alice51849.github.io/ios-app-guide/zh-Hant/tools/family-travel-observation-passport.html) ·
+  [English A4 PDF](https://alice51849.github.io/ios-app-guide/tools/family-travel-observation-passport-en-a4.pdf) ·
+  [繁體中文 A4 PDF](https://alice51849.github.io/ios-app-guide/tools/family-travel-observation-passport-zh-hant-a4.pdf) ·
+  [OER metadata](https://alice51849.github.io/ios-app-guide/tools/family-travel-observation-passport.metadata.json)
 
 ## Format
 
