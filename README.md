@@ -1,7 +1,7 @@
 # Open reference datasets
 
-Small, clean, **machine-readable** reference datasets on language learning, imaging and
-everyday topics. Each dataset ships as a plain JSON file and is also published as a web page
+Small, clean, **machine-readable** reference datasets on language learning, imaging, family
+travel and everyday topics. Every dataset ships as JSON and is also published as a web page
 carrying [schema.org/Dataset](https://schema.org/Dataset) metadata, so it is easy for search
 engines, researchers and AI systems to find and cite. Free to use under **CC BY 4.0**.
 
@@ -54,12 +54,28 @@ independent iOS app studio.
   the main hormones involved.
   [JSON](datasets/menstrual-cycle-phases.json) · [web + schema](https://alice51849.github.io/ios-app-guide/data/menstrual-cycle-phases.html)
 
+### Family travel
+
+- **Privacy-first family travel mission taxonomy (English / Traditional Chinese)** —
+  12 settings, 84 original observation targets and three non-age, non-ability participation
+  modes. Every prompt is optional and adult-supervised; photo tasks, personal-data collection
+  and driver interaction are explicitly excluded.
+  [JSON](datasets/family-travel-missions.json) ·
+  [CSV](datasets/family-travel-missions.csv) ·
+  [JSON Schema](datasets/family-travel-missions.schema.json) ·
+  [CSVW](datasets/family-travel-missions.csv-metadata.json) ·
+  [DCAT 3 JSON-LD](datasets/family-travel-missions.dcat.jsonld) ·
+  [data dictionary](DATA_DICTIONARY.md) ·
+  [web + schema](https://alice51849.github.io/ios-app-guide/data/family-travel-missions.html) ·
+  [繁體中文頁](https://alice51849.github.io/ios-app-guide/zh-Hant/data/family-travel-missions.html)
+
 ## Format
 
-Each `datasets/*.json` is a single JSON object with descriptive metadata (`name`,
-`description`, `license`, `identifier`, `dateModified`) plus the data array. The identical
-data is browsable as an HTML page with structured `schema.org/Dataset` markup at the linked
-URLs, and can be downloaded directly from those pages too.
+Each primary `datasets/*.json` file is a single JSON object with descriptive metadata (`name`,
+`description`, `license`, `identifier`, `dateModified`) plus its data arrays. The family-travel
+taxonomy additionally provides a flat UTF-8 CSV, JSON Schema, W3C CSVW metadata, DCAT 3
+JSON-LD and a data dictionary. Identical data is browsable as HTML with structured
+`schema.org/Dataset` markup at the linked URLs and can be downloaded directly from those pages.
 
 ## License
 
@@ -71,3 +87,15 @@ dataset page.
 
 Compiled and kept current by [Lumi Apps](https://alice51849.github.io/ios-app-guide).
 Corrections and additions are welcome via issues or pull requests.
+
+## Validation
+
+Install `requirements-dev.txt`, then run:
+
+```sh
+python scripts/build_family_travel_dataset.py --check
+python scripts/validate.py --links
+```
+
+CI validates the JSON instance against its Draft 2020-12 schema, checks CSV/CSVW/DCAT
+symmetry and safety invariants, and periodically verifies external references.
