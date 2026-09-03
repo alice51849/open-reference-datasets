@@ -68,7 +68,7 @@ and CSV distributions with DCAT 3 JSON-LD. The public HTML landing page separate
 Suggested attribution:
 
 > Lumi Apps (2026), *Privacy-first family travel mission taxonomy*, version 1.0.0,
-> CC BY 4.0, https://alice51849.github.io/ios-app-guide/data/family-travel-missions.html
+> CC BY 4.0, https://open.cait518.cc/ios-app-guide/data/family-travel-missions.html
 
 The dataset is original. Reusers should retain the license, creator, version and canonical
 identifier, and should not imply endorsement by the agencies named in `officialReferences`.
